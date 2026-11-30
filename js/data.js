@@ -226,13 +226,6 @@ window.SITE = {
         "Het project volgt drie lijnen — conceptueel, psycho-affectief en zintuiglijk — en is interdisciplinair. Het centrale thema is migranten en ontheemden.",
       ],
     },
-    ficha: [
-      { k: { es: "Eje temático", en: "Theme", nl: "Thema" }, v: { es: "Personas migrantes y desplazadas", en: "Migrant and displaced people", nl: "Migranten en ontheemden" } },
-      { k: { es: "Dirigido a", en: "Aimed at", nl: "Doelgroep" }, v: { es: "Adultos (18–60 años)", en: "Adults (18–60)", nl: "Volwassenen (18–60 jaar)" } },
-      { k: { es: "Público espectador", en: "Audience", nl: "Publiek" }, v: { es: "General", en: "General", nl: "Algemeen" } },
-      { k: { es: "Duración", en: "Duration", nl: "Looptijd" }, v: { es: "2026 – 2029", en: "2026 – 2029", nl: "2026 – 2029" } },
-      { k: { es: "Beneficiaria", en: "Grantee", nl: "Begunstigde" }, v: { es: "Rita del Carmen Cifuentes González", en: "Rita del Carmen Cifuentes González", nl: "Rita del Carmen Cifuentes González" } },
-    ],
     comoUsar: {
       es: [
         "Recorra el camino: cada capítulo es una parada del trayecto, de las lunas a las estrellas.",

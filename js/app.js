@@ -145,9 +145,8 @@
         </ol>
       </div></section>
 
-      <section class="block" id="historia" aria-labelledby="h-hist"><div class="wrap intro-grid">
+      <section class="block" id="historia" aria-labelledby="h-hist"><div class="wrap">
         <div><h2 id="h-hist">${t("history")}</h2>${(tx(I.historia) || []).map(p => `<p>${esc(p)}</p>`).join("")}</div>
-        <dl class="ficha">${I.ficha.map(f => `<div><dt>${esc(tx(f.k))}</dt><dd>${esc(tx(f.v))}</dd></div>`).join("")}</dl>
       </div></section>
 
       <section class="block" id="como-usar" aria-labelledby="h-how"><div class="wrap">
