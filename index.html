@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trayecto de Lunas, Soles y Estrellas</title>
+  <meta name="description" content="Plataforma del proyecto interdisciplinario Trayecto de Lunas, Soles y Estrellas: narrativas de personas migrantes y desplazadas, 2026–2029.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,400;9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
+
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="Trayecto de Lunas, Soles y Estrellas — inicio">
+      <svg class="brand-mark" viewBox="0 0 48 16" aria-hidden="true">
+        <path d="M10 2.5A5.5 5.5 0 1 0 10 13.5A4.4 4.4 0 1 1 10 2.5Z" class="m-luna"/>
+        <circle cx="24" cy="8" r="3.2" class="m-sol"/>
+        <g class="m-sol-rays"><path d="M24 1.5v2M24 12.5v2M17.5 8h2M28.5 8h2M19.4 3.4l1.4 1.4M27.2 11.2l1.4 1.4M19.4 12.6l1.4-1.4M27.2 4.8l1.4-1.4"/></g>
+        <path d="M40 2l1.6 4.2 4.4.2-3.4 2.8 1.2 4.3L40 11l-3.8 2.5 1.2-4.3L34 6.4l4.4-.2z" class="m-estrella"/>
+      </svg>
+      <span class="brand-text">Trayecto <em>de Lunas, Soles y Estrellas</em></span>
+    </a>
+
+    <button class="nav-toggle" aria-expanded="false" aria-controls="mainnav">
+      <span aria-hidden="true">☰</span> <span data-i18n="menu">Menú</span>
+    </button>
+
+    <nav id="mainnav" class="mainnav" aria-label="Principal">
+      <ul>
+        <li><a href="#/" data-i18n="nav_home">Inicio</a></li>
+        <li><a href="#/capitulos" data-i18n="nav_chapters">Capítulos</a></li>
+        <li><a href="#/colaboradores" data-i18n="nav_collab">Colaboradores</a></li>
+        <li><a href="#/porton" data-i18n="nav_porton">Portón de Atrás</a></li>
+        <li><a href="#/patrocinadores" data-i18n="nav_sponsors">Patrocinadores</a></li>
+        <li class="store-link" hidden><a href="#/tienda" data-i18n="nav_store">Tienda</a></li>
+      </ul>
+    </nav>
+
+    <div class="tools">
+      <label class="visually-hidden" for="lang" data-i18n="language">Idioma</label>
+      <select id="lang" class="lang"></select>
+      <button class="a11y-btn" aria-haspopup="dialog" aria-controls="a11y">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M4 8h16M12 8v6m0 0-4 7m4-7 4 7"/></svg>
+        <span data-i18n="a11y">Accesibilidad</span>
+      </button>
+    </div>
+  </header>
+
+  <dialog id="a11y" class="a11y-panel" aria-labelledby="a11y-h">
+    <h2 id="a11y-h" data-i18n="a11y_title">Ajustes de accesibilidad</h2>
+    <div class="row">
+      <span data-i18n="text_size">Tamaño de texto</span>
+      <div class="stepper">
+        <button data-a11y="smaller"><span aria-hidden="true">A−</span><span class="visually-hidden" data-i18n="smaller">Reducir texto</span></button>
+        <output id="fs-out">100%</output>
+        <button data-a11y="larger"><span aria-hidden="true">A+</span><span class="visually-hidden" data-i18n="larger">Aumentar texto</span></button>
+      </div>
+    </div>
+    <label class="row switch"><span data-i18n="contrast">Alto contraste</span><input type="checkbox" data-a11y="contrast"></label>
+    <label class="row switch"><span data-i18n="underline">Subrayar enlaces</span><input type="checkbox" data-a11y="underline"></label>
+    <label class="row switch"><span data-i18n="motion">Detener animaciones</span><input type="checkbox" data-a11y="motion"></label>
+    <div class="row end">
+      <button class="ghost" data-a11y="reset" data-i18n="reset">Restablecer</button>
+      <button class="primary" data-a11y="close" data-i18n="close">Cerrar</button>
+    </div>
+  </dialog>
+
+  <div id="lac-notice" class="notice" role="note" hidden></div>
+
+  <main id="main" tabindex="-1"></main>
+
+  <div id="live" class="visually-hidden" aria-live="polite"></div>
+
+  <footer class="footer">
+    <p class="support" data-i18n="footer_support"></p>
+    <p><a id="mail" href="#"></a> · © 2026–2029 Trayecto de Lunas, Soles y Estrellas</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
